@@ -1,0 +1,151 @@
+/* === General Body & Fonts === */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f0f4f8; 
+    margin: 0; 
+    padding: 0; 
+    text-align: center;
+}
+
+/* === Header === */
+h1 {
+    color: #1565c0;
+    margin-top: 20px;
+    font-size: 2.2em;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.2);
+    animation: fadeIn 1.5s ease-in;
+}
+
+/* === Menu Buttons === */
+.menu {
+    margin: 20px 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.menu button {
+    margin: 5px;
+    padding: 12px 30px;
+    background: linear-gradient(135deg, #42a5f5, #1976d2);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 1em;
+    transition: 0.4s;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.menu button:hover {
+    background: linear-gradient(135deg, #64b5f6, #0d47a1);
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.25);
+}
+
+/* === Sections === */
+.section {
+    display: none;
+    background: white;
+    padding: 25px 35px;
+    margin: 25px auto;
+    width: 750px;
+    border-radius: 20px;
+    box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+    text-align: left;
+    animation: fadeSlide 0.8s ease-out;
+}
+
+/* === Inputs & Textareas === */
+input, textarea {
+    margin: 10px 0;
+    padding: 12px;
+    width: 95%;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 1em;
+    transition: 0.3s;
+}
+
+input:focus, textarea:focus {
+    border-color: #1976d2;
+    box-shadow: 0 0 8px rgba(25,118,210,0.3);
+    outline: none;
+}
+
+/* === General Buttons === */
+button {
+    margin: 12px;
+    padding: 12px 25px;
+    background: linear-gradient(135deg, #29b6f6, #0288d1);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: linear-gradient(135deg, #03a9f4, #0277bd);
+    transform: translateY(-2px);
+}
+
+/* === Tables === */
+table {
+    margin: 20px auto;
+    border-collapse: collapse;
+    width: 95%;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    animation: fadeIn 1s ease-in;
+}
+
+th, td {
+    border: 1px solid #bbb;
+    padding: 10px;
+    text-align: center;
+    font-size: 0.95em;
+    transition: 0.3s;
+}
+
+th {
+    background-color: #42a5f5;
+    color: white;
+    font-weight: bold;
+}
+
+tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+tr:hover {
+    background-color: #e3f2fd;
+    transform: scale(1.02);
+    transition: 0.2s;
+}
+
+/* === Paragraphs === */
+p {
+    font-weight: bold;
+    font-size: 1.1em;
+    color: #333;
+}
+
+/* === Canvas Chart === */
+canvas {
+    display: block;
+    margin: 15px auto;
+    max-width: 90%;
+}
+
+/* === Animations === */
+@keyframes fadeIn {
+    0% {opacity: 0;}
+    100% {opacity: 1;}
+}
+
+@keyframes fadeSlide {
+    0% {opacity: 0; transform: translateY(20px);}
+    100% {opacity: 1; transform: translateY(0);}
+}
